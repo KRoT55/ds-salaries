@@ -1,0 +1,9 @@
+family,median_k,p25_k,p75_k,n
+Data / BI Analyst,122.26,94.77,158.12,4549
+Other,141.78,107.91,185.0,1986
+Data Engineer,160.0,122.78,203.0,5088
+Data Scientist,166.84,127.52,214.45,3470
+Management,175.45,135.5,227.05,3988
+Software / Platform,176.72,133.89,227.73,7855
+Research,183.56,142.6,240.0,2132
+ML / AI Engineer,193.3,148.0,250.0,3025

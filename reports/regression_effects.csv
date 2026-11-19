@@ -1,0 +1,19 @@
+,factor,group,effect_pct,lo_pct,hi_pct
+0,level,Entry,-16.78,-17.83,-15.73
+1,level,Executive,47.96,45.61,50.35
+2,level,Senior,23.37,22.5,24.24
+3,family,Data Engineer,23.09,21.76,24.43
+4,family,Data Scientist,26.71,25.21,28.22
+5,family,ML / AI Engineer,48.67,46.74,50.63
+6,family,Management,39.01,37.39,40.64
+7,family,Other,6.37,4.91,7.85
+8,family,Research,43.81,41.55,46.11
+9,family,Software / Platform,34.56,33.2,35.93
+10,remote,Hybrid,-14.57,-20.26,-8.46
+11,remote,Remote,-1.61,-2.3,-0.92
+12,country,AU,-9.23,-12.03,-6.33
+13,country,CA,-16.5,-17.45,-15.54
+14,country,DE,-33.4,-36.3,-30.37
+15,country,GB,-38.98,-40.09,-37.84
+16,country,NL,-43.71,-45.78,-41.56
+17,country,Other,-55.14,-56.07,-54.19

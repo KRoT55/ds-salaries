@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+requests
+statsmodels
+matplotlib>=3.7
+plotly>=6
+kaleido
+streamlit>=1.35
+pstyle @ git+https://github.com/KRoT55/pstyle
+pytest

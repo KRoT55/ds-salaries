@@ -1,0 +1,20 @@
+{
+  "rows_raw": 151445,
+  "rows_used": 70890,
+  "years": "2022\u20132025",
+  "us_share_pct": 83.9,
+  "median_all_k": 139.5,
+  "median_us_senior_k": 164.0,
+  "entry_to_senior_x": 1.71,
+  "top_family": "ML / AI Engineer",
+  "top_family_k": 193.3,
+  "bottom_family": "Data / BI Analyst",
+  "bottom_family_k": 122.3,
+  "remote_vs_onsite_senior_pct": -3.0,
+  "model_senior_vs_mid_pct": 23.4,
+  "model_remote_pct": -1.6,
+  "lowest_country": "LT",
+  "lowest_country_vs_us_pct": -61.5,
+  "r2": 0.34,
+  "model_n": 70890
+}
