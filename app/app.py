@@ -41,4 +41,4 @@ k[2].metric("Records", f"{len(d):,}")
 fam = A.medians(d, "family", min_n=20).sort_values("median_k")
 st.plotly_chart(viz.family_plotly(fam, f"· {country} · {', '.join(levels)} · {years[0]}–{years[1]}"),
                 use_container_width=True)
-st.caption("Built by [KRoT55](https://github.com/KRoT55) · charts: pstyle")
+st.caption("made by [KRoT55](https://github.com/KRoT55)")
